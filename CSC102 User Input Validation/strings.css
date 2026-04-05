@@ -1,0 +1,15 @@
+
+ body{
+    background-image: url(Site\ bg.jpg);
+    background-size: cover;
+    color: rgb(136, 102, 168);
+    font-family:monospace;
+    font-size: large;
+}
+
+h1{
+    text-align: left;
+    font-family: monospace;
+ }
+
+

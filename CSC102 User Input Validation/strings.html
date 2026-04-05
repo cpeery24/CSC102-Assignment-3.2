@@ -1,0 +1,50 @@
+<!-- Kirby Potter-->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Input Validation</title>
+    <!--title is just the title of the document that will show in the browser tab-->
+    <link rel="stylesheet" href="strings.css">
+    <!--Here I linked my CSS file so my webpage doesn't look dull and boring-->
+    <script src = "strings.js"></script>
+    <!--Here I linked my JavaScript file so the functions actually work-->
+</head>
+<body>
+    <h1>Login</h1>
+    <!--The main heading of the page which will be seen at the very top in the largest font-->
+    <br>
+    <form id = "login" onsubmit = "return false">
+        <!-- established an ID for the form-->
+        <!-- onsubmit is what happens when the form is submitted-->
+        <!-- return false prevents refresh/returning to the previous page-->
+        First Name: <input type = "text" id = "firstName"/>
+        <!--input type determines what type of input must be entered. This will create a text box for the user to enter their name-->
+        <!--assigned ID so we can use "getElementByID" later-->
+        <br>
+        <br>
+        Last Name: <input type = "text" id = "lastName"/>
+        <!--Repeated the same input type for last name-->
+        <br>
+        <br>
+        Zip Code: <input type = "number" id = "zipCode"/>
+        <!--ZIP code input type must only be numbers, a text box is created allowing users to enter their ZIP code-->
+        <br>
+        <br>
+        Password: <input type = "password" id = "password"/>
+        <!--input type "password" stars out the user's input for security. I know password isn't part of the assignment, but I was coding along with the recording and figured, "Why not?"-->
+        <br>
+        <br>
+        <input type = "submit" onclick = "checkCredentials()">
+        <!--When the user hits the "submit" button, all credentials will be chacked and validated to ensure the rules have been followed-->
+        <br>
+        <!--All breaks for styling and consistency-->
+    </form>
+    <br>
+    <p id = "status">
+        Status of login: 
+        <!--Status is the ID that will be references when the if/else if/else statements are being checked in the Javascript file-->
+    </p>
+</body>
+</html>
